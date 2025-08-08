@@ -5,7 +5,7 @@ const ProductDetail = () => {
   const { state: product } = useLocation();
   const navigate = useNavigate();
 
-  // If product data is missing (direct URL access), go back
+  // If product data is missing (direct URL access), go back t
   if (!product) {
     navigate("/");
     return null;
